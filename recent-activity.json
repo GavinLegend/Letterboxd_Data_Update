@@ -1,7 +1,15 @@
 {
   "source": "https://letterboxd.com/goorison/rss/",
-  "latest_activity_at": "2026-11-25T04:31:21+00:00",
+  "latest_activity_at": "2026-11-28T03:50:16+00:00",
   "items": [
+    {
+      "title": "Home Alone 2: Lost in New York",
+      "year": "1992",
+      "rating": "2.5",
+      "watched_date": "2026-11-27",
+      "published_at": "2026-11-28T03:50:16+00:00",
+      "url": "https://letterboxd.com/goorison/film/home-alone-2-lost-in-new-york/"
+    },
     {
       "title": "The Web",
       "year": "2013",
@@ -393,14 +401,6 @@
       "watched_date": "2012-01-19",
       "published_at": "2026-10-21T16:53:58+00:00",
       "url": "https://letterboxd.com/goorison/film/detective-conan-magician-of-the-silver-sky/2/"
-    },
-    {
-      "title": "Detective Conan: Magician of the Silver Sky",
-      "year": "2004",
-      "rating": "3.5",
-      "watched_date": "2011-08-04",
-      "published_at": "2026-10-21T16:53:41+00:00",
-      "url": "https://letterboxd.com/goorison/film/detective-conan-magician-of-the-silver-sky/1/"
     }
   ]
 }
