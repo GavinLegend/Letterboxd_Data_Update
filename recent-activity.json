@@ -1,7 +1,15 @@
 {
   "source": "https://letterboxd.com/goorison/rss/",
-  "latest_activity_at": "2026-12-28T08:39:35+00:00",
+  "latest_activity_at": "2026-12-30T08:26:23+00:00",
   "items": [
+    {
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "year": "2026",
+      "rating": "3.5",
+      "watched_date": "2026-12-30",
+      "published_at": "2026-12-30T08:26:23+00:00",
+      "url": "https://letterboxd.com/goorison/film/the-further-mis-adventures-of-cliff-booth/"
+    },
     {
       "title": "Club Kid",
       "year": "2026",
@@ -73,14 +81,6 @@
       "watched_date": "2026-11-13",
       "published_at": "2026-11-14T11:08:11+00:00",
       "url": "https://letterboxd.com/goorison/film/making-all-quiet-on-the-western-front/"
-    },
-    {
-      "title": "Ice Age: Continental Drift",
-      "year": "2012",
-      "rating": "2.5",
-      "watched_date": "2026-11-12",
-      "published_at": "2026-11-13T04:22:00+00:00",
-      "url": "https://letterboxd.com/goorison/film/ice-age-continental-drift/"
     }
   ]
 }
